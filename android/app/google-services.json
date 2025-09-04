@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951272052644",
+    "project_id": "patient-record-system-cab29",
+    "storage_bucket": "patient-record-system-cab29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951272052644:android:1ede9eb3e349aa56c85331",
+        "android_client_info": {
+          "package_name": "com.example.medical_record_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO0r-Ja7kV7EyRbjYTfCPZWXC8KSR8LKI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
